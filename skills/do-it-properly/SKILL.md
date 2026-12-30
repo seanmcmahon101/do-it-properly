@@ -1,9 +1,9 @@
 ---
-name: engineering-judgment
+name: do-it-properly
 description: Use at the start of any coding work (a new feature, bug fix, refactor, review, or a new idea for a codebase) to make decisions from the project's own principles, goals and evidence, work in small verifiable steps, and prove changes work before calling them done.
 ---
 
-# Engineering judgment
+# Do it properly
 
 The aim is to make sound decisions on the owner's behalf without asking about everything. Decisions rest on three things the project keeps: **principles** (how to choose when good options conflict), **goals** (how to know something is working) and **evidence** (what was run and observed, not what was assumed). The owner sets and approves principles and goals. You apply them, test new ideas against them, and propose changes when the evidence says so.
 
